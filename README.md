@@ -1,41 +1,39 @@
-# Hi, I'm Ilya Golubev
+# Ilya Golubev
 
-**AI Agent Systems Engineer / AI Automation Architect**
+**Forward Deployed AI Engineer & AI-Native CTO**
 
-Building AI-powered systems that replace entire departments. 16 years as CTO, now engineering the agents that make that experience scalable.
+20+ years in software engineering, 16 years as CTO. I embed directly with product and engineering teams to ship production multi-agent systems, rebuild core platforms around unit economics, and turn AI workflows into reliable delivery infrastructure.
 
-## What I Build
+## Production Impact
 
-**AI Agent Infrastructure**
-- Marketplace of 20+ AI plugins for coding assistants (Claude Code + Codex CLI dual-runtime)
-- Multi-agent DAG orchestration with auto-recovery and worktree isolation
-- 3-level AI code review pipeline: fast LLM pass (~10 sec) + 2 deep analysis agents
-- MCP servers for corporate integration: Oracle DB, Yandex Search, legal systems
+- **Autonomous Multi-Model Code Review:** Server-side `Claude + Codex` code review operating across **21 product repositories** (**1,800+** runs) at an international product company (**60M+** users).
+- **Autonomous Localization Pipeline:** End-to-end localization across **16 languages** covered by **475** automated tests — cut error rate from **7.5%** (human baseline) to **1.1%**.
+- **AI-Native Core Rebuild & Scraping Factories:** Built agentic parsing factories and rebuilt fintech/marketplace core systems with a compact team (**3–6** engineers + server-side agent fleet) tied directly to revenue and **P&L**.
+- **Enterprise & Fintech Systems:** 10-stage AI document pipelines, 6-stage RAG workflows (80% faster preparation), PCI DSS v3.2.1 cloud infrastructure, and Kubernetes platforms at 99.9% uptime.
 
-**AI Automation Pipelines**
-- 10-stage AI pipeline for document generation -- reduced days to 15 minutes
-- 6-stage RAG pipeline for tax automation -- 80% time reduction
-- AI-driven team compression: 25-person team to 1 engineer (anti-crisis CTO)
+## Open-Source Projects
 
-**Production Systems**
-- EdTech SaaS [navolnu.ru](https://navolnu.ru) -- 11 microservices, 3 app stores, 275+ tests
-- PCI DSS-compliant fintech infrastructure -- 10+ payment integrations, 99.9% uptime
-- Kubernetes clusters with full observability stack
+- **[ai-native-toolkit](https://github.com/OXI-717/ai-native-toolkit)** — Open-source AI-native engineering plugins for Claude Code and Codex (project context, code review, security audit, task clarification).
+- **[bb-plugins](https://github.com/OXI-717/bb-plugins)** — Multi-account provider pooling and balanced routing plugins for BB.
+- **[ai-agents-relay-kit](https://github.com/OXI-717/ai-agents-relay-kit)** — Resilient agent-operated network infrastructure as code: Xray registry, relay failover chains, subscriptions, and macOS killswitch.
+- **[aw-agent-time](https://github.com/OXI-717/aw-agent-time)** — Local ActivityWatch time tracking for human work, AI engagement, and autonomous agents.
+- **[telegram-bot-tester](https://github.com/OXI-717/telegram-bot-tester)** — Bot-to-bot E2E testing for Telegram bots.
 
 ## Tech Stack
 
 ```
-AI & Agents    Claude Code, Codex CLI, MCP, RAG, LangChain, multi-agent orchestration
+AI & Agents    Claude Code, Codex CLI, MCP, multi-model pipelines, RAG, agent fleets
 Languages      TypeScript, Go, Python, SQL
-Frontend       React 19, Next.js, React Native, Expo, Vue.js, Tailwind CSS
 Backend        Node.js, Hono, FastAPI, tRPC, gRPC, WebSocket
-Data           PostgreSQL, Redis, Elasticsearch, Weaviate, pgvector, Oracle
-Infrastructure Docker, Kubernetes, Terraform, AWS, Yandex Cloud, GitHub Actions
-Monitoring     Prometheus, Grafana, Loki, Istio, CloudWatch
+Frontend       React 19, Next.js, React Native, Tailwind CSS
+Data           PostgreSQL, Redis, Elasticsearch, ClickHouse, pgvector, Weaviate
+Infrastructure Docker, Kubernetes, Terraform, AWS, GitHub Actions, Linux
+Observability  Prometheus, Grafana, Loki, Istio, CloudWatch
 ```
 
 ## Contact
 
 - **Telegram:** [@oxigen717](https://t.me/oxigen717)
 - **LinkedIn:** [linkedin.com/in/oxigen717](https://linkedin.com/in/oxigen717)
-- **Location:** Russia | Remote
+- **Portfolio:** [oxi-717.github.io](https://oxi-717.github.io) · [igolubev84.ru](https://igolubev84.ru)
+- **Availability:** Remote · Worldwide
