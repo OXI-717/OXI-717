@@ -13,8 +13,8 @@
 
 ## Open-Source Projects
 
-- **[ai-native-toolkit](https://github.com/OXI-717/ai-native-toolkit)** — Open-source AI-native engineering plugins for Claude Code and Codex (project context, code review, security audit, task clarification).
-- **[bb-plugins](https://github.com/OXI-717/bb-plugins)** — Multi-account provider pooling and balanced routing plugins for BB.
+- **[bb-plugins](https://github.com/OXI-717/bb-plugins)** — Route models, isolate browser profiles, organize threads and manage secrets with 12 open-source BB plugins (11 original plugins in BB Marketplace plus our Auto Archive fork).
+- **[ai-native-toolkit](https://github.com/OXI-717/ai-native-toolkit)** — Carry context between sessions, clarify requirements and review changes. Choose from 19 plugins for Claude Code, with 13 also available in Codex.
 - **[ai-agents-relay-kit](https://github.com/OXI-717/ai-agents-relay-kit)** — Resilient agent-operated network infrastructure as code: Xray registry, relay failover chains, subscriptions, and macOS killswitch.
 - **[aw-agent-time](https://github.com/OXI-717/aw-agent-time)** — Local ActivityWatch time tracking for human work, AI engagement, and autonomous agents.
 - **[telegram-bot-tester](https://github.com/OXI-717/telegram-bot-tester)** — Bot-to-bot E2E testing for Telegram bots.
