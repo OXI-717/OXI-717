@@ -14,6 +14,7 @@
 ## Open-Source Projects
 
 - **[bb-plugins](https://github.com/OXI-717/bb-plugins)** — Route models, isolate browser profiles, organize threads and manage secrets with 12 open-source BB plugins (11 original plugins in BB Marketplace plus our Auto Archive fork).
+- **[Upstream Contributions to BB Core (get-bb/bb)](https://github.com/get-bb/bb/pulls?q=is%3Apr+author%3AOXI-717+is%3Amerged)** — Merged upstream fixes and protocol extensions in the BB agent IDE: pooled model catalog discovery, ACP usage reporting, machine-auth proxy socket cleanup, managed terminal routing, and event-loop stall diagnostics.
 - **[ai-native-toolkit](https://github.com/OXI-717/ai-native-toolkit)** — Carry context between sessions, clarify requirements and review changes. Choose from 19 plugins for Claude Code, with 13 also available in Codex.
 - **[ai-agents-relay-kit](https://github.com/OXI-717/ai-agents-relay-kit)** — Resilient agent-operated network infrastructure as code: Xray registry, relay failover chains, subscriptions, and macOS killswitch.
 - **[aw-agent-time](https://github.com/OXI-717/aw-agent-time)** — Local ActivityWatch time tracking for human work, AI engagement, and autonomous agents.
